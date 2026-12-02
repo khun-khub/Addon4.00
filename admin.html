@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co; frame-src https://challenges.cloudflare.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07311f">
+<title>หลังบ้าน | คลังแอดออน</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🔐%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<div class="page">
+<div class="r" style="margin-bottom:8px"><a class="b" href="./">← หน้าหลัก</a><button type="button" data-prefs>⚙️ ตั้งค่า / ธีม</button></div>
+<h1>🔐 หลังบ้านเจ้าของเว็บ</h1>
+<div class="box" id="login">
+  <label for="em">อีเมลแอดมิน</label><input id="em" type="email" autocomplete="email">
+  <label for="pw">รหัสผ่าน</label><input id="pw" type="password" autocomplete="current-password">
+  <div id="cap"></div><button id="go" class="main" type="button" style="width:100%;margin-top:8px">เข้าสู่ระบบ</button>
+</div>
+<div class="box" id="mfa" hidden><p id="mfamsg"></p><img id="qr" alt="QR" hidden><small id="sec"></small>
+  <label for="code">รหัส 6 หลัก</label><input id="code" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="000000"><button id="vfy" class="main" type="button" style="width:100%;margin-top:8px">ยืนยัน</button></div>
+<div id="panel" hidden>
+  <div class="r" id="tabs"></div>
+  <div class="box" id="tools" hidden><div class="r"><input id="q" type="search" placeholder="🔍 ค้นหาชื่อ / เจ้าของ"><select id="sf" aria-label="สถานะ"><option value="">ทุกสถานะ</option><option value="pending">รอตรวจ</option><option value="approved">ขึ้นเว็บแล้ว</option><option value="rejected">ไม่ผ่าน</option><option value="deleted">ถูกซ่อน</option></select></div></div>
+  <div class="box" id="list"></div><div class="pager" id="pager" hidden></div>
+  <button id="out" type="button">ออกจากระบบ</button>
+</div>
+<p id="st">ยินดีต้อนรับ</p>
+</div>
+<dialog id="ed" aria-label="แก้ไขผลงาน"></dialog>
+<script src="lib.js"></script>
+<script src="upload.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

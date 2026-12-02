@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co; frame-src https://challenges.cloudflare.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07311f">
+<title>สมาชิก / ส่งผลงาน | คลังแอดออน greensea6767</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🐉%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<div class="page">
+<div class="r" style="margin-bottom:8px"><a class="b" href="./">← หน้าหลัก</a><button type="button" data-prefs>⚙️ ตั้งค่า / ธีม</button></div>
+<h1>🐉 สมาชิก และส่งผลงานมาแจก</h1>
+
+<div class="box" id="auth">
+  <div class="r"><button id="tin" type="button">เข้าสู่ระบบ</button><button id="tup" type="button">สมัครสมาชิก</button></div>
+  <label for="em">อีเมล</label><input id="em" type="email" autocomplete="email" placeholder="you@example.com">
+  <div id="nmw" hidden><label for="nm">ชื่อผู้ใช้ (ขึ้นเป็นเจ้าของผลงาน)</label><input id="nm" autocomplete="username" maxlength="20" placeholder="3-20 ตัว: ตัวอักษร ตัวเลข _"></div>
+  <label for="pw">รหัสผ่าน</label>
+  <div class="pw"><input id="pw" type="password" autocomplete="current-password" placeholder="อย่างน้อย 10 ตัว มีตัวอักษรและตัวเลข"><button id="eye" type="button" aria-label="แสดง/ซ่อนรหัสผ่าน">👁</button></div>
+  <div id="consent" hidden><label class="ck"><input id="agree" type="checkbox"><span>ฉันอายุ 13 ปีขึ้นไป (หากอายุต่ำกว่า 20 ปี ได้รับความยินยอมจากผู้ปกครองแล้ว) และยอมรับ <a href="terms.html" target="_blank" rel="noopener">เงื่อนไขการใช้งาน</a> กับ <a href="privacy.html" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัว</a></span></label></div>
+  <div id="cap"></div>
+  <button id="go" class="main" type="button" style="width:100%;margin-top:8px"></button>
+  <div class="r" style="margin-top:6px"><button id="forgot" type="button">ลืมรหัสผ่าน</button><button id="resend" type="button" hidden>ส่งอีเมลยืนยันอีกครั้ง</button></div>
+</div>
+
+<div class="box" id="newpw" hidden><h3>ตั้งรหัสผ่านใหม่</h3><input id="np" type="password" autocomplete="new-password" placeholder="รหัสผ่านใหม่ (10 ตัวขึ้นไป)"><button id="setpw" class="main" type="button" style="width:100%;margin-top:8px">บันทึก</button></div>
+
+<div id="panel" hidden>
+  <p id="who"></p>
+  <div class="box" id="up"></div>
+  <div class="box"><h3>ผลงานของฉัน</h3><div id="mine"></div></div>
+  <div class="box"><h3>บัญชีของฉัน</h3>
+    <div class="r"><button id="out" type="button">ออกจากระบบ</button><button id="del" type="button" class="danger">ลบบัญชีและข้อมูลทั้งหมดของฉัน</button></div>
+    <small>การลบบัญชีลบอีเมล ชื่อผู้ใช้ ผลงานและไฟล์ทั้งหมดของคุณถาวร กู้คืนไม่ได้ (งานที่คนดาวน์โหลดไปแล้วลบจากเครื่องคนอื่นไม่ได้) อ่านรายละเอียดที่ <a href="privacy.html">นโยบายความเป็นส่วนตัว</a></small>
+  </div>
+</div>
+<p id="st">ยินดีต้อนรับ</p>
+<footer><a href="privacy.html">ความเป็นส่วนตัว</a> · <a href="terms.html">เงื่อนไขการใช้งาน</a></footer>
+</div>
+<script src="lib.js"></script>
+<script src="upload.js"></script>
+<script src="account.js"></script>
+</body>
+</html>
